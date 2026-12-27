@@ -9,3 +9,6 @@
 
 
 пожалуйста поставьте звёздочку
+
+
+установите: pip install python-telegram-bot requests
